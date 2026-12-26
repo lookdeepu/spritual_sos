@@ -164,3 +164,17 @@ Notification preferences: Let people choose how often they receive quotes, such 
 ### Ch04.2 — SubTask03 Status
 
 Not started
+
+## Appendix
+
+### Appendix 01 — Related Link 01
+
+https://lookdeepu.github.io/divine-quotes-pwa/
+
+### Appendix 02 — Related Link 02
+
+https://github.com/lookdeepu/divine-quotes-pwa
+
+### Appendix 03 — Related Link 03
+
+https://varmavinay.github.io/spritual_sos/
