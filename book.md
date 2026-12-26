@@ -1,108 +1,166 @@
-# Spiritual SOS
-## A Short Book of the I Thee Vision
+# Spiritual SOS — Project Book
 
-*A quiet companion for moments that need a little more light.*
+## Ch01 — Project SOS
 
----
+### Ch01.1 — Short Description
 
-## Ch 1 — The Moment of Need
+Android spiritual inspiration app using I am – Daily Affirmations (com.hrd.iam) as the confirmed UX reference, adapted for Bhagavad Gita, Quran, and Bible content.
 
-Life does not always announce when it becomes heavy. Sometimes the mind is crowded, the heart is tired, or the next step feels unclear. In those moments, a small and steady reminder can help a person pause, breathe and find a little perspective.
+### Ch01.2 — Priority
 
-Spiritual SOS is conceived as a gentle companion for those moments. It brings meaningful words, daily intentions and reflection into one calm space. Its purpose is not to prescribe belief or promise a solution. It is to make encouragement easier to reach.
+P1
 
-The guiding phrase is **I Thee**: a personal invitation to meet each day with intention, faith and kindness.
+### Ch01.4 — Assigned To
 
-## Ch 2 — A Home for Many Traditions
+Sai Chandu Kalla
 
-Wisdom is carried through many spiritual traditions. The app's content foundation draws from four sources:
+### Ch01.5 — Additional Notes
 
-- The Bible
-- The Bhagavad Gita
-- The Quran
-- The Guru Granth Sahib
+Discussion with Client (Abhi): https://app.notion.com/p/3c4c887c63e8803a918dd9c1bd009ea4
 
-People may choose a preferred tradition or explore across sources. Their preference should shape the experience without becoming a barrier. The app must treat every tradition with care, preserve context and identify quotations accurately.
+### Ch01.8 — Support Desk
 
-A quotation, an interpretation and an original affirmation are not the same thing. The experience should make that distinction clear. Original encouragement must never be presented as scripture.
+datapoetic@gmail.com
 
-## Ch 3 — From Reading to Daily Practice
+### Ch01.9 — Current Status
 
-A useful daily experience should be simple enough to return to.
+Current Status: Awaiting coffee cup conversation with Abhi
 
-A person opens the app and finds a message for the day. They can read it, explore another message, discover content by source or theme, and keep the words that matter. Themes may include gratitude, courage, peace, hope, confidence, patience and resilience.
+### Ch01.10 — Dependencies
 
-A message can become the beginning of a small practice: read, pause, reflect and carry one intention into the day. Reflection prompts and optional private notes can help turn a passing message into a personal moment.
+- Apple Mac Book
+- Apple Developer Account
+- Dedicated Intern
 
-The goal is not to keep people staring at a screen. The goal is to help them leave the screen with something meaningful.
+### Ch01.11 — End Date
 
-## Ch 4 — A Personal Space
+2026-10-25
 
-Spiritual encouragement is personal. The app should let people choose how they experience it.
+### Ch01.12 — ID
 
-Personalisation may include a preferred spiritual source, themes, display preferences, a personal name and reminder settings. People should be able to change their choices later.
+49
 
-Saved messages, received-message history and reflections belong in a clear, private library. The experience should remain useful without requiring an account. Personal notes and saved content should be private by default.
+### Ch01.14 — Person
 
-## Ch 5 — Gentle Reminders, Never Pressure
+Related people recorded in Notion:
+- user://2fcd872b-594c-81ea-854b-0002c7828eb8
+- user://3dbd872b-594c-8123-b440-0002d3719106
+- user://f619f173-79a0-4d9c-a2e3-4f9fea848461
 
-A reminder can be a small nudge toward a meaningful pause. It should never become a demand.
+### Ch01.16 — Status
 
-People should control reminder times, selected sources, quiet hours and the ability to pause or resume notifications. The future experience may support multiple reminders and platform-specific home-screen widgets.
+In progress
 
-Optional ambient audio and calm visual backgrounds may create a more settled reading environment. They must remain optional, accessible and easy to control. The words should always remain readable, and sound should never start unexpectedly.
+### Ch01.17 — Urgency
 
-## Ch 6 — The Foundation Already Built
+U2
 
-The existing repository is a Flutter application for Android, iOS and the web. Its current foundation includes:
+### Ch01.19 — Budget
 
-- A welcome flow and a choice of Christian, Hindu, Muslim, Sikh or no particular tradition.
-- Home, History and Profile areas, with mobile and desktop navigation.
-- A daily message experience, source filters and the ability to show another message.
-- Message details with source citation, save, share and reflection note.
-- Received-message history and saved messages.
-- Daily scheduled notifications on Android and iOS, plus Web Push reminders on the website.
-- Light and dark themes, local storage and web offline support after the first visit.
+900
 
-The starter content contains 80 sample quotations, with 20 from each of the four sources. This is a starting collection, not a complete spiritual library.
+### Ch01.28 — Subtask 01 Deadline
 
-The existing foundation should be preserved and improved incrementally. A feature described in this book as a future experience must not be treated as shipped until it has been implemented and tested.
+2026-10-21
 
-## Ch 7 — The Next Chapters of the Product
+### Ch01.33 — VIP Ticket
 
-The intended evolution can be delivered in practical stages.
+Yes
 
-1. **Audit the foundation:** map existing screens, data, notification flows and tests against the target experience.
-2. **Build the affirmation library:** add a maintainable model for original affirmations, themes and source references, then support search and discovery.
-3. **Deepen personalisation:** add theme preferences, display options and more flexible reminder controls.
-4. **Strengthen daily practice:** refine the journey from a daily message to saving, reflecting and revisiting.
-5. **Add atmosphere:** introduce optional backgrounds and ambient audio with accessibility and performance controls.
-6. **Explore widgets and polish:** add supported home-screen widgets and complete responsive, platform and release testing.
+### Client Direction
 
-Each stage should form a complete, testable user journey rather than a collection of disconnected screens.
+The client has identified the exact reference product: [I am – Daily Affirmations](https://play.google.com/store/apps/details?id=com.hrd.iam) by Monkey Taps (Android package: `com.hrd.iam`). Spiritual SOS will use this app as the product and UX benchmark, adapting its relevant experience patterns to spiritual content from the Bhagavad Gita, Quran, and Bible. The Android app name recorded in the client discussion is **I am**; Spiritual SOS remains the working project name unless the client confirms a rename.
 
-## Ch 8 — Trust Is Part of the Experience
+### Product Objective
 
-A spiritual wellbeing app must earn trust through its choices.
+Build an Android spiritual affirmation and daily inspiration app that delivers short, uplifting messages drawn from or inspired by three religious text traditions:
 
-It should encourage and support, never pressure, judge or claim to replace professional care. It should avoid manipulative engagement patterns, excessive notifications and intrusive advertising. It should use accessible typography, sufficient contrast, screen-reader labels and reduced-motion-friendly interactions.
+- Bhagavad Gita
+- Quran
+- Bible
 
-The current app stores personal settings, saved messages, reflections and history locally. The web reminder service uses the information required to deliver browser notifications, including a push address, reminder time, time zone and selected source.
+The experience should make it easy for users to receive, read, revisit, and personalise spiritual reminders throughout the day.
 
-Credentials, signing keys, private VAPID keys, personal notes and real user data must never be committed to the repository. Any future accounts, analytics, cloud sync or third-party service require a fresh privacy review.
+### Reference Product and Feature Baseline
 
-## Ch 9 — A Measure of Success
+**Confirmed reference app:** [I am – Daily Affirmations by Monkey Taps (Google Play)](https://play.google.com/store/apps/details?id=com.hrd.iam)
 
-Success is not measured by how long a person stays in the app or how many notifications they receive.
+**Android package:** `com.hrd.iam`
 
-A better measure is whether the experience helps someone find a relevant message, reflect without friction, return by choice and feel respected throughout the journey.
+**Reference use:** Analyse the app's screens, onboarding, content presentation, personalisation, notification controls, visual themes, and premium boundaries. Record feature-by-feature parity decisions before implementation.
 
-The product should be calm, dependable and inclusive. It should make space for belief without demanding it, and make room for reflection without pretending to have every answer.
+The published reference-app description confirms these baseline patterns:
 
-## Epilogue — A Little More Light
+- A library of positive affirmation-style messages.
+- Selection of daily intentions or topics.
+- User-configurable reminders delivered throughout the day.
+- A simple, repeatable daily practice centred on short messages.
 
-A small message cannot solve every difficulty. It can, however, offer a pause, a thought or a direction when one is needed.
+### Spiritual SOS Adaptation — Proposed Scope
 
-That is the promise of Spiritual SOS: a quiet place to find words worth keeping, wisdom worth considering and a moment worth making one's own.
+1. **Content experience**
+   - Present spiritual messages from the Bhagavad Gita, Quran, and Bible.
+   - Organise content by source and meaningful themes or intentions.
+   - Display the source/book and verse or passage reference wherever available.
+   - Preserve accurate wording, translation attribution, and appropriate context.
+2. **Personalisation**
+   - Let users select the scripture traditions and themes they want to see.
+   - Let users configure reminder frequency and quiet hours.
+   - Explore saving/favouriting messages for later revisiting.
+3. **Daily delivery**
+   - Deliver scheduled spiritual reminders as Android notifications.
+   - Allow users to manage notification timing and frequency.
+   - Provide an onboarding preview so users understand the experience before enabling notifications.
+4. **Mobile experience**
+   - Reproduce the reference app's broad interaction patterns, not its proprietary code, branding, artwork, or written content.
+   - Create original Spiritual SOS visual design and app assets.
+   - Prioritise Android delivery; confirm any iOS requirement separately.
 
-*Small words. A little more light.*
+### Feature-Parity Discovery — Not Yet Confirmed
+
+Review the reference app and agree which additional features belong in the first release: home-screen widgets, custom messages, themes/backgrounds, search, streaks, subscriptions or premium content, and backup/synchronisation. Do not treat these as committed deliverables until the client approves them.
+
+### Initial Acceptance Criteria
+
+- Users can choose one or more supported scripture sources.
+- Users can browse or receive messages organised around selected themes.
+- Users can configure reminder frequency and quiet hours.
+- Scheduled notifications deliver the selected spiritual content reliably.
+- Users can identify the scripture source and passage reference for displayed content.
+- The app uses original Spiritual SOS branding, design assets, and implementation.
+
+### Open Decisions
+
+- Complete a structured walkthrough of the confirmed reference app and agree the exact first-release feature-parity list.
+- Confirm exact first-release feature parity after a reference-app walkthrough.
+- Confirm translations, languages, content permissions/licensing, and who approves scripture text.
+- Confirm whether saved messages, widgets, custom messages, themes, and premium features are in scope.
+- Confirm Android-only versus future iOS support.
+
+### Scope Note
+
+This is a functional and experience reference, not a commitment to copy the third-party app exactly. Spiritual SOS must use original code, UI assets, brand identity, and properly sourced/licensed scripture translations. Existing project requirements such as quote saving, onboarding preview, notification preferences, and quiet hours should be assessed against this updated direction rather than silently dropped.
+
+> A quote a day keep your unhappiness away..
+
+- [ ] Add a line about letting people save a quote that helped, so they can come back to it on a rough day.
+
+Onboarding note: Show people a sample quote before asking them to turn on notifications, so they know what to expect.
+
+Notification preferences: Let people choose how often they receive quotes, such as once a day or once a week.
+
+## Ch02 — Showcase Designs
+
+**SubTask01_Ch02:** Showcase designs with 3 different types
+
+## Ch03 — Publish the App
+
+**SubTask02_Ch03:** Publish the app in Expo
+
+## Ch04 — Quiet Hours
+
+**SubTask03_Ch04:** Add a line about quiet hours so people can choose when not to receive quote notifications.
+
+### Ch04.2 — SubTask03 Status
+
+Not started
